@@ -10,6 +10,7 @@
 
 export const entries = [
   { date: '2026-12-16', activity: '4 mile run', duration: '40 minutes' },
+  { date: '2026-12-16', activity: 'Push', duration: '45 minutes' },
   { date: '2026-12-14', activity: '12 mile run', duration: '100 minutes' },
   { date: '2026-12-13', activity: '7 mile run', duration: '60 minutes' },
   { date: '2026-09-04', activity: '5 mile run', duration: '40 minutes' },
